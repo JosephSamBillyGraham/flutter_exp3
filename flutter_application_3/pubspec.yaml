@@ -1,0 +1,34 @@
+name: travel_destination_explorer
+description: A new Flutter project to explore travel destinations.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.0
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # This section MUST be updated with the new image files
+  assets:
+    - assets/images/peopleinparis.jpg
+    - assets/images/kyoto.jpg
+    - assets/images/newyork.jpg
+    - assets/images/santorini.jpg
+    - assets/images/machupicchu.jpg
+    - assets/images/rome.jpg
+    - assets/images/sydney.jpg
+    - assets/images/cairo.jpg
+    - assets/images/rio.jpg
+    - assets/images/banff.jpg
